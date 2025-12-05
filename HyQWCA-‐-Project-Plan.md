@@ -6,8 +6,7 @@ Legend: `[*] done` · `---*----` you are here · `[ ] planned`
 **Timeline:** Jan 2026 — Dec 2027  
 **We are here:** `---*----` (move the `*` as you progress)
 
-Jan 2026  ----|----  Jul 2026  ----|----  Jan 2027  ----|----  Jul 2027  ----|----  Dec 2027
-           ---*----
+Jan 2026  ----*----  Jul 2026  ----|----  Jan 2027  ----|----  Jul 2027  ----|----  Dec 2027
 
 ### Work packages (WP)
 
