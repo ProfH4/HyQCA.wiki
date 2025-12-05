@@ -23,10 +23,10 @@ Jan 2026  ----*----  Jul 2026  ----|----  Jan 2027  ----|----  Jul 2027  ----|--
 **WP2 — Classical preprocessing (DL) (Month 2–10)**
 - [ ] CNN/Autoencoder denoising + feature learning
 - [ ] Robustness tests to noise/drift
-- [ ] Lightweight baselines (logistic/MLP) for sanity checks
+- [ ] Lightweight baselines for sanity checks
 
 **WP3 — Quantum modules (VQE/QAOA) (Month 4–14)**
-- [ ] Implement VQE/QAOA blocks (Qiskit + PennyLane)
+- [ ] Implement Quantum Computing blocks
 - [ ] Parameterization + differentiation strategy (parameter-shift / adjoint where possible)
 - [ ] Simulator benchmarking + resource reporting (qubits, depth, shots)
 
@@ -38,7 +38,7 @@ Jan 2026  ----*----  Jul 2026  ----|----  Jan 2027  ----|----  Jul 2027  ----|--
 **WP5 — End-to-end prototype & validation (Month 12–22)**
 - [ ] Integrated pipeline (preprocessing → quantum → decision)
 - [ ] Clinical validation plan execution with partner centers
-- [ ] Target check: ROC‑AUC ≥ 0.90 and >5% improvement vs classical-only pipeline
+- [ ] Target check
 
 **WP6 — TRL progression & demo (Month 18–24)**
 - [ ] TRL3 → TRL5 evidence pack (tests, artifacts, documentation)
@@ -48,7 +48,7 @@ Jan 2026  ----*----  Jul 2026  ----|----  Jan 2027  ----|----  Jul 2027  ----|--
 ### Deliverables (editable list)
 - D1: Reproducible benchmark suite + metrics dashboard — [ ]  
 - D2: Classical preprocessing module (trained + documented) — [ ]  
-- D3: Quantum module library (VQE/QAOA) + examples — [ ]  
+- D3: Quantum Computing Algorithmen + examples — [ ]  
 - D4: RL scheduler + evaluation report — [ ]  
 - D5: End-to-end demo + validation report — [ ]  
 - D6: Open-source release (tagged version) — [ ]  
