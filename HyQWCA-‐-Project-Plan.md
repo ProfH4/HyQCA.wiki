@@ -11,7 +11,7 @@ Jan 2026  ----*----  Jul 2026  ----|----  Jan 2027  ----|----  Jul 2027  ----|--
 ### Work packages (WP)
 
 **WP0 — Setup & governance (Month 1–2)**
-- [ ] Repo + CI/CD + coding standards
+- [x] Repo + CI/CD + coding standards
 - [ ] Data governance, ethics, documentation templates
 - [ ] Definition of success metrics & baseline evaluation protocol
 
