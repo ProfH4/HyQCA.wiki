@@ -12,13 +12,13 @@ Jan 2026  ----*----  Jul 2026  ----|----  Jan 2027  ----|----  Jul 2027  ----|--
 
 **WP0 — Setup & governance (Month 1–2)**
 - [x] Repo + CI/CD + coding standards
-- [ ] Data governance, ethics, documentation templates
-- [ ] Definition of success metrics & baseline evaluation protocol
+- [x] Data governance, ethics, documentation templates
+- [x] Definition of success metrics & baseline evaluation protocol
 
 **WP1 — Data pipeline & sensor integration (Month 1–6)**
-- [ ] Sensor calibration routines (graphene‑printed capacitive tremor sensors)
-- [ ] Data ingestion + preprocessing (sync/resample/filter)
-- [ ] Dataset versioning + reproducible splits (subject/session aware if applicable)
+- [ ] Sensor calibration routines
+- [ ] Data ingestion + preprocessing
+- [ ] Dataset versioning + reproducible splits
 
 **WP2 — Classical preprocessing (DL) (Month 2–10)**
 - [ ] CNN/Autoencoder denoising + feature learning
